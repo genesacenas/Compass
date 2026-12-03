@@ -117,7 +117,7 @@ public class CompassView extends View {
         float tipY = cy - r - dp(34);
         drawArrow(canvas, cx, tipY, tipY + dp(28), cy - r + dp(16), dp(11), dp(5));
 
-        drawReadout(canvas, cx, cy, cy + dp(35));
+        drawReadout(canvas, cx, cy, cy + dp(35), 2 * (r - dp(62)));
     }
 
     // ------------------------------------------------------------------
@@ -154,7 +154,7 @@ public class CompassView extends View {
         // Fixed arrow in the middle, pointing at the current heading.
         drawArrow(canvas, cx, baseY - dp(62), baseY - dp(50), baseY, dp(7), dp(2));
 
-        drawReadout(canvas, cx, baseY + dp(85), baseY + dp(117));
+        drawReadout(canvas, cx, baseY + dp(85), baseY + dp(117), w - dp(32));
     }
 
     // ------------------------------------------------------------------
@@ -162,10 +162,10 @@ public class CompassView extends View {
     // ------------------------------------------------------------------
 
     /** "320°" and "Northwest", centred horizontally at the given baselines. */
-    private void drawReadout(Canvas canvas, float cx, float degreeBaseline, float nameBaseline) {
+    private void drawReadout(Canvas canvas, float cx, float degreeBaseline, float nameBaseline, float maxNameWidth) {
         int shown = Math.round(heading) % 360;
         canvas.drawText(shown + "°", cx, degreeBaseline, degreeText);
-        canvas.drawText(directionName, cx, nameBaseline, nameText);
+        drawFitted(canvas, directionName, cx, nameBaseline, nameText, maxNameWidth);
     }
 
     private void drawArrow(Canvas canvas, float x, float tipY, float headBaseY,
@@ -216,5 +216,14 @@ public class CompassView extends View {
         TypedValue tv = new TypedValue();
         context.getTheme().resolveAttribute(attr, tv, true);
         return tv.data;
+    }
+
+    /** Draws text, shrinking it if it is wider than maxWidth. */
+    private void drawFitted(Canvas canvas, String s, float x, float y, Paint p, float maxWidth) {
+        float original = p.getTextSize();
+        float width = p.measureText(s);
+        if (width > maxWidth) p.setTextSize(original * maxWidth / width);
+        canvas.drawText(s, x, y, p);
+        p.setTextSize(original);
     }
 }
