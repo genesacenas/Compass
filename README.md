@@ -1,5 +1,13 @@
 # Compass
 
+<p align="center">
+  <img src="docs/dial-dark.png" width="30%" alt="Dial, dark theme">
+  <img src="docs/dial-light.png" width="30%" alt="Dial, light theme">
+  <img src="docs/sighting.png" width="30%" alt="Sighting view">
+</p>
+
+> A beginner-friendly Android app in plain Java. No Gradle, no IDE needed. Fork it, read it, change it.
+
 A simple, clean Android compass written in **plain Java**, built **without Gradle**.
 It is small on purpose, so you can read all of it, change things, and see what happens.
 
