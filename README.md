@@ -120,4 +120,4 @@ The tag `v1.0.0` becomes the version name `1.0.0`. The version code is the workf
 
 ## License
 
-Add the license of your choice (MIT is a common one for learning projects).
+MIT. See the [LICENSE](LICENSE) file.
