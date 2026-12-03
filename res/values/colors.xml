@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme -->
+    <color name="light_bg">#FFF9F7FD</color>
+    <color name="light_fg">#FF2E3038</color>
+    <color name="light_muted">#FF5F6270</color>
+    <color name="light_north">#FFB3261E</color>
+    <color name="light_arrow">#FF4A5F8F</color>
+    <color name="light_chip">#FFECEAF2</color>
+
+    <!-- Dark theme -->
+    <color name="dark_bg">#FF0D0E13</color>
+    <color name="dark_fg">#FFE6E6EC</color>
+    <color name="dark_muted">#FFA9ABB8</color>
+    <color name="dark_north">#FFF2B8B5</color>
+    <color name="dark_arrow">#FFAEBFEF</color>
+    <color name="dark_chip">#FF1B1B22</color>
+
+    <!-- Sensor status colours -->
+    <color name="acc_high">#FF2E9E57</color>
+    <color name="acc_medium">#FFE0A800</color>
+    <color name="acc_low">#FFE57A1F</color>
+    <color name="acc_unreliable">#FFD93636</color>
+
+    <color name="icon_background">#FF1E2A44</color>
+</resources>

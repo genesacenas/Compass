@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/compassBg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Top bar: title + three icon buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingEnd="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/app_name"
+            android:textColor="?attr/compassFg"
+            android:textSize="28sp" />
+
+        <ImageButton
+            android:id="@+id/btnMode"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_mode"
+            android:padding="10dp"
+            android:src="@drawable/ic_rotate"
+            android:tint="?attr/compassMuted" />
+
+        <ImageButton
+            android:id="@+id/btnStatus"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_status"
+            android:padding="10dp"
+            android:src="@drawable/ic_signal"
+            android:tint="?attr/compassMuted" />
+
+        <ImageButton
+            android:id="@+id/btnSettings"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_settings"
+            android:padding="10dp"
+            android:src="@drawable/ic_settings"
+            android:tint="?attr/compassMuted" />
+    </LinearLayout>
+
+    <!-- The compass itself takes all the space that is left -->
+    <com.bainamigo.compass.CompassView
+        android:id="@+id/compass"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Magnetic North / True North chip -->
+    <Button
+        android:id="@+id/btnNorth"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="28dp"
+        android:background="@drawable/bg_chip"
+        android:paddingStart="28dp"
+        android:paddingEnd="28dp"
+        android:stateListAnimator="@null"
+        android:textAllCaps="false"
+        android:textColor="?attr/compassMuted"
+        android:textSize="20sp" />
+</LinearLayout>

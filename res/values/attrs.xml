@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Our own theme attributes. Each theme (light/dark) gives them different
+     colours, so layouts and CompassView just ask for "compassBg", etc. -->
+<resources>
+    <attr name="compassBg" format="color" />
+    <attr name="compassFg" format="color" />
+    <attr name="compassMuted" format="color" />
+    <attr name="compassNorth" format="color" />
+    <attr name="compassArrow" format="color" />
+    <attr name="chipBg" format="color" />
+</resources>

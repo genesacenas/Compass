@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compass</string>
+
+    <string name="north_magnetic">Magnetic North</string>
+    <string name="north_true">True North</string>
+
+    <string name="cd_mode">Switch between dial and sighting view</string>
+    <string name="cd_status">Sensor status</string>
+    <string name="cd_settings">Settings</string>
+
+    <string name="settings">Settings</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="haptic">Haptic feedback</string>
+
+    <string name="no_sensor">This device has no compass sensor.</string>
+    <string name="location_denied">Location permission is needed to find true north.</string>
+    <string name="location_waiting">Looking for your location… showing magnetic north until then.</string>
+
+    <!-- Sensor status dialog -->
+    <string name="status_title">Sensor status</string>
+    <string name="status_source">Heading source: %1$s</string>
+    <string name="source_rotation">rotation vector sensor</string>
+    <string name="source_legacy">accelerometer + magnetometer</string>
+    <string name="status_accuracy">Magnetic sensor accuracy: %1$s</string>
+    <string name="status_field">Magnetic field: %1$.0f µT</string>
+    <string name="field_warning">Outside the normal Earth range (25–65 µT). Move away from metal, magnets and electronics.</string>
+    <string name="status_north_magnetic">Showing magnetic north.</string>
+    <string name="status_north_true">Showing true north (declination %1$+.1f°).</string>
+    <string name="status_north_true_nofix">True north is selected but there is no location yet, so 0° declination is used.</string>
+    <string name="calibrate_hint">Tip: move the phone in a figure-8 to calibrate the sensor.</string>
+
+    <string name="accuracy_high">High</string>
+    <string name="accuracy_medium">Medium</string>
+    <string name="accuracy_low">Low</string>
+    <string name="accuracy_unreliable">Unreliable</string>
+    <string name="accuracy_none">No contact</string>
+    <string name="accuracy_unknown">Unknown</string>
+
+    <string-array name="mode_names">
+        <item>Auto: dial when flat, sighting when upright</item>
+        <item>Dial only</item>
+        <item>Sighting only</item>
+    </string-array>
+
+    <!-- 16 compass points, in order, starting at North (0°) and going clockwise -->
+    <string-array name="directions">
+        <item>North</item>
+        <item>North-northeast</item>
+        <item>Northeast</item>
+        <item>East-northeast</item>
+        <item>East</item>
+        <item>East-southeast</item>
+        <item>Southeast</item>
+        <item>South-southeast</item>
+        <item>South</item>
+        <item>South-southwest</item>
+        <item>Southwest</item>
+        <item>West-southwest</item>
+        <item>West</item>
+        <item>West-northwest</item>
+        <item>Northwest</item>
+        <item>North-northwest</item>
+    </string-array>
+</resources>

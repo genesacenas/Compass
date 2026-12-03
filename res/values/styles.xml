@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppLight" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/light_bg</item>
+        <item name="android:statusBarColor">@color/light_bg</item>
+        <item name="android:navigationBarColor">@color/light_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="compassBg">@color/light_bg</item>
+        <item name="compassFg">@color/light_fg</item>
+        <item name="compassMuted">@color/light_muted</item>
+        <item name="compassNorth">@color/light_north</item>
+        <item name="compassArrow">@color/light_arrow</item>
+        <item name="chipBg">@color/light_chip</item>
+    </style>
+
+    <style name="AppDark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/dark_bg</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+        <item name="android:navigationBarColor">@color/dark_bg</item>
+        <item name="compassBg">@color/dark_bg</item>
+        <item name="compassFg">@color/dark_fg</item>
+        <item name="compassMuted">@color/dark_muted</item>
+        <item name="compassNorth">@color/dark_north</item>
+        <item name="compassArrow">@color/dark_arrow</item>
+        <item name="chipBg">@color/dark_chip</item>
+    </style>
+
+    <!-- The theme named in the manifest. It follows the phone's setting
+         (values-night/styles.xml swaps it for the dark one). MainActivity
+         can still override it from Settings. -->
+    <style name="AppTheme" parent="AppLight" />
+</resources>
