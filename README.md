@@ -1,9 +1,9 @@
 # Compass
 
 <p align="center">
-  <img src="docs/dial-dark.png" width="30%" alt="Dial, dark theme">
-  <img src="docs/dial-light.png" width="30%" alt="Dial, light theme">
-  <img src="docs/sighting.png" width="30%" alt="Sighting view">
+  <img src="docs/dial-dark.jpg" width="30%" alt="Dial, dark theme">
+  <img src="docs/dial-light.jpg" width="30%" alt="Dial, light theme">
+  <img src="docs/sighting.jpg" width="30%" alt="Sighting view">
 </p>
 
 > A beginner-friendly Android app in plain Java. No Gradle, no IDE needed. Fork it, read it, change it.
